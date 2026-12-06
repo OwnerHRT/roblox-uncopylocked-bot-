@@ -3,9 +3,9 @@ import re
 import discord
 from discord import app_commands
 
-BOT_NAME = os.getenv("BOT_NAME", "RBLX Uncopylocked")
-FOOTER_TEXT = os.getenv("FOOTER_TEXT", "RBLX Uncopylocked | Secure System")
-BRAND_COLOR = int(os.getenv("BRAND_COLOR", "0x0077B6"), 16)
+BOT_NAME = os.getenv("BOT_NAME", "Uncopylockers")
+FOOTER_TEXT = os.getenv("FOOTER_TEXT", "Uncopylockers | Secure System")
+BRAND_COLOR = int(os.getenv("BRAND_COLOR", "0x7C3AED"), 16)
 
 
 def brand_embed(
