@@ -20,7 +20,7 @@ COGS = [
 ]
 
 
-class RBLXUncopylockedBot(commands.Bot):
+class UncopylockersBot(commands.Bot):
     def __init__(self):
         intents = discord.Intents.all()
         super().__init__(command_prefix="!", intents=intents)
@@ -42,14 +42,14 @@ class RBLXUncopylockedBot(commands.Bot):
         await self.change_presence(
             activity=discord.Activity(
                 type=discord.ActivityType.watching,
-                name="RBLX Uncopylocked | /help",
+                name="Uncopylockers | /help",
             )
         )
         print(f"Logged in as {self.user} (ID: {self.user.id})")
 
 
 async def main():
-    bot = RBLXUncopylockedBot()
+    bot = UncopylockersBot()
     token = os.getenv("DISCORD_TOKEN")
     if not token:
         raise RuntimeError("Missing DISCORD_TOKEN in .env")
